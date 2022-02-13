@@ -16,3 +16,4 @@ There are also third-party mods:
 - [readmspa](https://github.com/GiovanH/tuhc-readmspa), the readmspa transcripts of flashes and panels
 - [bcplayer](https://github.com/GiovanH/tuhc-bcplayer), an in-app spoiler-aware music player that plays music from the bandcamp.
 - [damara](https://github.com/GiovanH/tuhc-damara), which adds ingame translations for Damara's dialogue in Openbound part 2.
+- [The Homestuck Slur Replacement](https://github.com/GiovanH/HomestuckSlurReplacement), which removes slurs from the comic and included social media.
