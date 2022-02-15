@@ -17,8 +17,11 @@ There are also third-party mods:
 - [bcplayer](https://github.com/GiovanH/tuhc-bcplayer), an in-app spoiler-aware music player that plays music from the bandcamp.
 - [damara](https://github.com/GiovanH/tuhc-damara), which adds ingame translations for Damara's dialogue in Openbound part 2.
 - [The Homestuck Slur Replacement](https://github.com/GiovanH/HomestuckSlurReplacement), which removes slurs from the comic and included social media.
-- [John's Erection](https://github.com/SeymourSchlong/JohnsErection), replaces one line in every page John speaks with the sentence: 'i have an erection.'
 
 Custom themes:
 
 - [Win95 / WinXP themes](https://github.com/GiovanH/tuhc-themes)
+
+Shitposts:
+
+- [John's Erection](https://github.com/SeymourSchlong/JohnsErection), replaces one line in every page John speaks with the sentence: 'i have an erection.'
