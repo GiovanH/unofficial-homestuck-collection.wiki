@@ -1,5 +1,9 @@
 Document useful variables and fun things to hook here.
 
+TIP #1: Quick ways to reload the app: Ctrl+R, middle clicking the refresh button (while in dev mode), F5 (while within the console/inspector).
+
+TIP #2: `/settings/mod` in the address bar jumps to the mod settings section when loaded. Crucial if you need to edit mod settings often during development.
+
 
 `archive.tweaks.modHomeRowItems` allows you to add new icons to the home screen:
 
