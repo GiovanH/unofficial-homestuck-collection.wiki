@@ -12,4 +12,5 @@ Document useful variables and fun things to hook here.
             title: 'Wizardy Herbert and the Mobius Slipknot',
             description: `<p class="whdesc">JUNIOR ACCOUNTING CAMP: It really <i>“adds up”</i> for your child’s future!</p>`
         })
+    }
 ```
