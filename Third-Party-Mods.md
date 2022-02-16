@@ -17,6 +17,7 @@ There are also third-party mods:
 - [bcplayer](https://github.com/GiovanH/tuhc-bcplayer), an in-app spoiler-aware music player that plays music from the bandcamp.
 - [damara](https://github.com/GiovanH/tuhc-damara), which adds ingame translations for Damara's dialogue in Openbound part 2.
 - [The Homestuck Slur Replacement](https://github.com/GiovanH/HomestuckSlurReplacement), which removes slurs from the comic and included social media.
+- [ [S] Seer: Ask](https://github.com/waitingforrobots/seerask), adds previously unused audio track by Toby Fox to flash Seer: Ask.
 
 Custom themes:
 
@@ -25,3 +26,5 @@ Custom themes:
 Shitposts:
 
 - [John's Erection](https://github.com/SeymourSchlong/JohnsErection), replaces one line in every page John speaks with the sentence: 'i have an erection.'
+
+- [Komm Susser Game Over](https://github.com/waitingforrobots/kstgo), replaces audio on page [S] Game Over with Komm Susser Tod from End of Evangelion
