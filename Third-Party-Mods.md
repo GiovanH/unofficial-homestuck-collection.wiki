@@ -19,6 +19,7 @@ There are also third-party mods:
 - [The Homestuck Slur Replacement](https://github.com/GiovanH/HomestuckSlurReplacement), which removes slurs from the comic and included social media.
 - [ [S] Seer: Ask](https://github.com/waitingforrobots/seerask), adds previously unused audio track by Toby Fox to flash Seer: Ask.
 - [Cloud BG Changer](https://github.com/Niklink/cloudBGchanger), variations for the default app background
+- [Neko](https://github.com/Bambosh/uhsc-mod-repo/tree/latest/neko) ([dl](https://github.com/Bambosh/uhsc-mod-repo/releases/download/latest/neko.zip)) gives you a little friend on your page.
 
 Custom themes:
 
