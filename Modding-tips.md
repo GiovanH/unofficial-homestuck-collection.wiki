@@ -19,3 +19,5 @@ Document useful variables and fun things to hook here.
         })
     }
 ```
+
+5. You can use HTML in your mod descriptions and mod settings descriptions. Simple and useful things to do are link to your mod's source code, format your description text, and embed or link images (you can include them in your mod folder and use routes and an `assets://` link)
