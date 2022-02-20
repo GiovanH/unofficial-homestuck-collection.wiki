@@ -21,6 +21,7 @@ There are also third-party mods:
 - [Cloud BG Changer](https://github.com/Niklink/cloudBGchanger), variations for the default app background
 - [Neko](https://github.com/Bambosh/uhsc-mod-repo/tree/latest/neko) ([dl](https://github.com/Bambosh/uhsc-mod-repo/releases/download/latest/neko.zip)) gives you a little friend on your page.
 - [NewsSocial](https://github.com/wheals/NewsSocial) adds the latest newsposts to the end of each page
+- [DOOM](https://github.com/kobacat/tuhc-doom) adds a playable DOOM, Heretic and Hexen
 
 Custom themes:
 
