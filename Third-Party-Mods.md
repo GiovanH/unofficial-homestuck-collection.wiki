@@ -4,7 +4,7 @@ If you write an extension, please add it to this list.
 
 ---
 
-A few general community mods are available in the [uhsc-mod-repo repository](https://github.com/Bambosh/uhsc-mod-repo):
+A few general mods are available in the [uhsc-mod-repo repository](https://github.com/Bambosh/uhsc-mod-repo):
 
 - [oddities](https://github.com/Bambosh/uhsc-mod-repo/tree/master/oddities), a mod that enables minor arcane features and tweaks in the collection app
 
@@ -12,23 +12,30 @@ The best way to download these is generally the [releases](https://github.com/Ba
 
 There are also third-party mods:
 
+## General
+
 - [The Homestuck Commentary Mod](https://github.com/GiovanH/tuhc-commentary), which adds author commentary where available.
 - [readmspa](https://github.com/GiovanH/tuhc-readmspa), the readmspa transcripts of flashes and panels
-- [bcplayer](https://github.com/GiovanH/tuhc-bcplayer), an in-app spoiler-aware music player that plays music from the bandcamp.
 - [damara](https://github.com/GiovanH/tuhc-damara), which adds ingame translations for Damara's dialogue in Openbound part 2.
+- [NewsSocial](https://github.com/wheals/NewsSocial) adds the latest newsposts to the end of each page
+
+## Swaps
+
 - [The Homestuck Slur Replacement](https://github.com/GiovanH/HomestuckSlurReplacement), which removes slurs from the comic and included social media.
 - [ [S] Seer: Ask](https://github.com/waitingforrobots/seerask), adds previously unused audio track by Toby Fox to flash Seer: Ask.
-- [Cloud BG Changer](https://github.com/Niklink/cloudBGchanger), variations for the default app background
-- [Neko](https://github.com/Bambosh/uhsc-mod-repo/tree/latest/neko) ([dl](https://github.com/Bambosh/uhsc-mod-repo/releases/download/latest/neko.zip)) gives you a little friend on your page.
-- [NewsSocial](https://github.com/wheals/NewsSocial) adds the latest newsposts to the end of each page
-- [DOOM](https://github.com/kobacat/tuhc-doom) adds a playable DOOM, Heretic and Hexen
 
-Custom themes:
+## Extras
+
+- [DOOM](https://github.com/kobacat/tuhc-doom) adds a playable DOOM, Heretic and Hexen
+- [bcplayer](https://github.com/GiovanH/tuhc-bcplayer), an in-app spoiler-aware music player that plays music from the bandcamp.
+- [Neko](https://github.com/Bambosh/uhsc-mod-repo/tree/latest/neko) ([dl](https://github.com/Bambosh/uhsc-mod-repo/releases/download/latest/neko.zip)) gives you a little friend on your page.
+
+## Themes
 
 - [Win95 / WinXP themes](https://github.com/GiovanH/tuhc-themes)
+- [Cloud BG Changer](https://github.com/Niklink/cloudBGchanger), variations for the default app background
 
-Shitposts:
+## Shitposts
 
 - [John's Erection](https://github.com/SeymourSchlong/JohnsErection), replaces one line in every page John speaks with the sentence: 'i have an erection.'
-
 - [Komm Susser Game Over](https://github.com/waitingforrobots/kstgo), replaces audio on page [S] Game Over with Komm Susser Tod from End of Evangelion
