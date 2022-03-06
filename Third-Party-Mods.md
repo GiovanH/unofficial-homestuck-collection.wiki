@@ -2,6 +2,8 @@ These extensions have been developed by various people who have made them availa
 
 If you write an extension, please add it to this list.
 
+For active support and more resources, [join our Discord Server!](https://discord.gg/43QHASFC2X)
+
 ---
 
 A few general mods are available in the [uhsc-mod-repo repository](https://github.com/Bambosh/uhsc-mod-repo):
