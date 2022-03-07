@@ -37,6 +37,9 @@ There are also third-party mods:
 - [Win95 / WinXP themes](https://github.com/GiovanH/tuhc-themes)
 - [Cloud BG Changer](https://github.com/Niklink/cloudBGchanger), variations for the default app background
 
+## Translations
+- [Brazilian Portuguese](https://drive.google.com/file/d/14wtBP63HIHde4voqhet7Gt5gXZKsy1Bo/view) (Act 1)
+
 ## Shitposts
 
 - [John's Erection](https://github.com/SeymourSchlong/JohnsErection), replaces one line in every page John speaks with the sentence: 'i have an erection.'
