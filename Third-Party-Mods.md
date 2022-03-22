@@ -35,6 +35,7 @@ There are also third-party mods:
 ## Themes
 
 - [Win95 / WinXP themes](https://github.com/GiovanH/tuhc-themes)
+- [Denizen Browser themes](https://github.com/Eldritchdraaks/Denizen-Themes), recreations of the main kids internet browsers.
 - [Cloud BG Changer](https://github.com/Niklink/cloudBGchanger), variations for the default app background
 
 ## Translations
