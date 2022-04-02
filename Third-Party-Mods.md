@@ -20,6 +20,10 @@ There are also third-party mods:
 - [readmspa](https://github.com/GiovanH/tuhc-readmspa), the readmspa transcripts of flashes and panels
 - [damara](https://github.com/GiovanH/tuhc-damara), which adds ingame translations for Damara's dialogue in Openbound part 2.
 - [NewsSocial](https://github.com/wheals/NewsSocial) adds the latest newsposts to the end of each page
+- [Plaintext Images](https://github.com/Squornshellous-Beta/Plaintext-Images): Replaces text styled via images with CSS effects.
+- [Morse Translator](https://github.com/Squornshellous-Beta/Morse-Translator): Replaces morse code with readable English.
+- [Easter Eggs](https://github.com/Squornshellous-Beta/Easter-Eggs): Notes Flashes containing Trickster Mode or link easter eggs.
+- [Contrast Improver](https://github.com/Squornshellous-Beta/Contrast-Improver): Adds a contrasting background to text which is hard to read.
 
 ## Swaps
 
