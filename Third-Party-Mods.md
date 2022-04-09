@@ -51,3 +51,4 @@ There are also third-party mods:
 - [John's Erection](https://github.com/SeymourSchlong/JohnsErection), replaces one line in every page John speaks with the sentence: 'i have an erection.'
 - [Komm Susser Game Over](https://github.com/waitingforrobots/kstgo), replaces audio on page [S] Game Over with Komm Susser Tod from End of Evangelion
 - [Ke$hastuck](https://github.com/Eldritchdraaks/Keshastuck), replaces music on some pages with mashups made for during the 2012 Ke$hastuck meme.
+- [High Quality Rips Mod](https://github.com/thecnoNSMB/siivagunner_mod), replaces music on some pages with mashups and edits made for the SiIvagunner YouTube channel.
