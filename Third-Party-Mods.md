@@ -31,6 +31,7 @@ There are also third-party mods:
 - [ [S] Seer: Ask](https://github.com/waitingforrobots/seerask), adds previously unused audio track by Toby Fox to flash Seer: Ask.
 - [AI Upscaled AIDS](https://github.com/Sharkalien/AI-Upscaled-AIDS), which replaces the comic pages of And It Don't Stop with larger upscaled ones.
 - [New Alternian Alphabet](https://github.com/Eldritchdraaks/New-Alternian-Alphabet), which replaces all readable Alternian text with the alphabet from Hiveswap.
+- [JOHN DO THE WINDY THING](https://github.com/Niklink/JOHN-DO-THE-WINDY-THING-mod), which restores the unofficially modified audi oto Dave's Phat Beat Machine.
 
 ## Extras
 
