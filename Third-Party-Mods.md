@@ -24,6 +24,7 @@ There are also third-party mods:
 - [Morse Translator](https://github.com/Squornshellous-Beta/Morse-Translator): Replaces morse code with readable English.
 - [Easter Eggs](https://github.com/Squornshellous-Beta/Easter-Eggs): Notes Flashes containing Trickster Mode or link easter eggs.
 - [Contrast Improver](https://github.com/Squornshellous-Beta/Contrast-Improver): Adds a contrasting background to text which is hard to read.
+- [Rex Duodecim Angelus](https://github.com/AriahSiwik/tuhc-rda): Inserts the popular fan animation "Rex Duodecim Angelus" into the comic.
 
 ## Swaps
 
