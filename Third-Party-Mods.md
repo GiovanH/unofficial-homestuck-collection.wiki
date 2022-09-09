@@ -48,6 +48,7 @@ There are also third-party mods:
 
 ## Translations
 - [Brazilian Portuguese](https://drive.google.com/file/d/14wtBP63HIHde4voqhet7Gt5gXZKsy1Bo/view) (Act 1)
+- [Russian](https://drive.google.com/file/d/1lKnkT5QoAQ9QoBnpqyMUgL1-v6An5bRT/view?usp=sharing) (Whole MSPA & _Homestuck too, of course_)
 
 ## Shitposts
 
