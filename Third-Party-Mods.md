@@ -25,6 +25,7 @@ There are also third-party mods:
 - [Easter Eggs](https://github.com/Squornshellous-Beta/Easter-Eggs): Notes Flashes containing Trickster Mode or link easter eggs.
 - [Contrast Improver](https://github.com/Squornshellous-Beta/Contrast-Improver): Adds a contrasting background to text which is hard to read.
 - [Rex Duodecim Angelus](https://github.com/AriahSiwik/tuhc-rda): Inserts the popular fan animation "Rex Duodecim Angelus" into the comic.
+- [Text Color Adjustments](https://github.com/SSM240/TUHC-TextColorAdjustments): Adjusts certain text colors to make things more legible on the default theme.
 
 ## Swaps
 
