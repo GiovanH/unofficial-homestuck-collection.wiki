@@ -30,10 +30,11 @@ There are also third-party mods:
 ## Swaps
 
 - [The Homestuck Slur Replacement](https://github.com/GiovanH/HomestuckSlurReplacement), which removes slurs from the comic and included social media.
-- [ [S] Seer: Ask](https://github.com/waitingforrobots/seerask), adds previously unused audio track by Toby Fox to flash Seer: Ask.
+- [[S] Seer: Ask](https://github.com/waitingforrobots/seerask), adds previously unused audio track by Toby Fox to flash Seer: Ask.
 - [AI Upscaled AIDS](https://github.com/Sharkalien/AI-Upscaled-AIDS), which replaces the comic pages of And It Don't Stop with larger upscaled ones.
 - [New Alternian Alphabet](https://github.com/Eldritchdraaks/New-Alternian-Alphabet), which replaces all readable Alternian text with the alphabet from Hiveswap.
-- [JOHN DO THE WINDY THING](https://github.com/Niklink/JOHN-DO-THE-WINDY-THING-mod), which restores the unofficially modified audi oto Dave's Phat Beat Machine.
+- [JOHN DO THE WINDY THING](https://github.com/Niklink/JOHN-DO-THE-WINDY-THING-mod), which restores the unofficially modified audio to Dave's Phat Beat Machine.
+- [Magic MacGuffins](https://github.com/nattropaic/magic-macguffins): Replaces uses of “juju” in chatlogs with “[magic] [macguffin](https://en.wikipedia.org/wiki/MacGuffin)”, inspired by the podcast [Homestuck Made This World](https://rangedtouch.com/homestuck-made-this-world/).
 
 ## Extras
 
