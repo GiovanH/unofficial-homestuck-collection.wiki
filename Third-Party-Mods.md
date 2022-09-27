@@ -41,6 +41,7 @@ There are also third-party mods:
 - [DOOM](https://github.com/kobacat/tuhc-doom) adds a playable DOOM, Heretic and Hexen
 - [bcplayer](https://github.com/GiovanH/tuhc-bcplayer), an in-app spoiler-aware music player that plays music from the bandcamp.
 - [Neko](https://github.com/Bambosh/uhsc-mod-repo/tree/latest/neko) ([dl](https://github.com/Bambosh/uhsc-mod-repo/releases/download/latest/neko.zip)) gives you a little friend on your page.
+- [Puzzlestuck](https://github.com/GiovanH/tuhc-puzzlestuck) The puzzlestuck flash game, ported to a browser page
 
 ## Themes
 
