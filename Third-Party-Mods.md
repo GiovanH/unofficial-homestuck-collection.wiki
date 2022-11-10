@@ -60,3 +60,4 @@ There are also third-party mods:
 - [Komm Susser Game Over](https://github.com/waitingforrobots/kstgo), replaces audio on page [S] Game Over with Komm Susser Tod from End of Evangelion
 - [Ke$hastuck](https://github.com/Eldritchdraaks/Keshastuck), replaces music on some pages with mashups made for during the 2012 Ke$hastuck meme.
 - [High Quality Rips Mod](https://github.com/thecnoNSMB/siivagunner_mod), replaces music on some pages with mashups and edits made for the SiIvagunner YouTube channel.
+- [Zoosmell Pooplord](https://github.com/FlaringK/Zoosmell-Pooplord), replaces every text instance of the beta kids names with their initial, sillier ones 
