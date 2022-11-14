@@ -26,6 +26,7 @@ There are also third-party mods:
 - [Contrast Improver](https://github.com/Squornshellous-Beta/Contrast-Improver): Adds a contrasting background to text which is hard to read.
 - [Rex Duodecim Angelus](https://github.com/AriahSiwik/tuhc-rda): Inserts the popular fan animation "Rex Duodecim Angelus" into the comic.
 - [Text Color Adjustments](https://github.com/SSM240/TUHC-TextColorAdjustments): Adjusts certain text colors to make things more legible on the default theme.
+- [UHC POV Cam](https://github.com/FlaringK/UHC-POV-Cam): A port of [madman-bob's POV Cam](https://github.com/madman-bob/Homestuck-POV-Cam) extension for the Homestuck website.
 
 ## Swaps
 
