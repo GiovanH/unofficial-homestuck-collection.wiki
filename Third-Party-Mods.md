@@ -27,6 +27,7 @@ There are also third-party mods:
 - [Rex Duodecim Angelus](https://github.com/AriahSiwik/tuhc-rda): Inserts the popular fan animation "Rex Duodecim Angelus" into the comic.
 - [Text Color Adjustments](https://github.com/SSM240/TUHC-TextColorAdjustments): Adjusts certain text colors to make things more legible on the default theme.
 - [UHC POV Cam](https://github.com/FlaringK/UHC-POV-Cam): A port of [madman-bob's POV Cam](https://github.com/madman-bob/Homestuck-POV-Cam) extension for the Homestuck website.
+- [eraserhead](https://gist.github.com/GiovanH/36da0849a44088ec79635de1ca1ad59a): Another typing quirk remover (WIP)
 
 ## Swaps
 
