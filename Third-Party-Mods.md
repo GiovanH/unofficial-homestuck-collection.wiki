@@ -46,6 +46,7 @@ There are also third-party mods:
 - [Neko](https://github.com/Bambosh/uhsc-mod-repo/tree/latest/neko) ([dl](https://github.com/Bambosh/uhsc-mod-repo/releases/download/latest/neko.zip)) gives you a little friend on your page.
 - [Puzzlestuck](https://github.com/GiovanH/tuhc-puzzlestuck) The puzzlestuck flash game, ported to a browser page
 - [Homestuck Epilogues](https://github.com/FlaringK/UHC-homestuck-epilogues) Ten years after their adventure began, the heroes are enjoying a well-earned retirement on Earth C. But John still has one last choice to make.
+- [pogo](https://gist.github.com/GiovanH/d5dd1bc6803d284cfb2a58228762a808) uses <a href='https://sharkalien.itch.io/imp-pogo-ride'>sharkalien's godot pogo ride remake</a> 
 
 ## Themes
 
