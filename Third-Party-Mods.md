@@ -28,6 +28,7 @@ There are also third-party mods:
 - [Text Color Adjustments](https://github.com/SSM240/TUHC-TextColorAdjustments): Adjusts certain text colors to make things more legible on the default theme.
 - [UHC POV Cam](https://github.com/FlaringK/UHC-POV-Cam): A port of [madman-bob's POV Cam](https://github.com/madman-bob/Homestuck-POV-Cam) extension for the Homestuck website.
 - [eraserhead](https://gist.github.com/GiovanH/36da0849a44088ec79635de1ca1ad59a): Another typing quirk remover (WIP)
+- [semantic](https://github.com/GiovanH/uhc-semantic): Adds semantic tag info to text, and a page for browsing chat logs by speaker. Modding resource to be used for quirks and other handling.
 
 ## Swaps
 
