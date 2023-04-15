@@ -20,6 +20,6 @@ The format of mspa pages is
 
 `content` is MSPA-styled HTML.
 
-Content fields starting with |<WORD>LOG| are wrapped in a spoiler block. Word can be any word.
+Content fields starting with |\<WORD\>LOG| are wrapped in a spoiler block. Word can be any word.
 
 If WORD is `author`, the log is styled as an authorlog, without the collapsible button.
