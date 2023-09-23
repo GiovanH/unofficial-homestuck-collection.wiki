@@ -59,7 +59,7 @@ There are also third-party mods:
 
 ## Translations
 - [Brazilian Portuguese](https://drive.google.com/file/d/14wtBP63HIHde4voqhet7Gt5gXZKsy1Bo/view) (Act 1)
-- [Russian v1.06](https://drive.google.com/drive/folders/1wSuWH2o4ODaKp6ml1BohF98uXRFB4-xh?usp=sharing) (Whole MSPA & _Homestuck too, of course_)
+- [Russian v1.20](https://drive.google.com/drive/folders/1wSuWH2o4ODaKp6ml1BohF98uXRFB4-xh?usp=sharing) (Whole MSPA & _Homestuck too, of course_)
 
 ## Shitposts
 
