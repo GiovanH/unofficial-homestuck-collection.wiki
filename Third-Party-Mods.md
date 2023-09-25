@@ -68,3 +68,4 @@ There are also third-party mods:
 - [Ke$hastuck](https://github.com/Eldritchdraaks/Keshastuck), replaces music on some pages with mashups made for during the 2012 Ke$hastuck meme.
 - [High Quality Rips Mod](https://github.com/thecnoNSMB/siivagunner_mod), replaces music on some pages with mashups and edits made for the SiIvagunner YouTube channel.
 - [Zoosmell Pooplord](https://github.com/FlaringK/Zoosmell-Pooplord), replaces every text instance of the beta kids names with their initial, sillier ones 
+- [Long Aquarius](https://github.com/PerfectlyGenericSalamander/LongAquarius), lengthens the Aquarius symbol by an absurd amount every time (only most times) it appears on screen.
