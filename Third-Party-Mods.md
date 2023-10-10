@@ -8,6 +8,7 @@ For active support and more resources, [join our Discord Server!](https://discor
 
 A few general mods are available in the [uhsc-mod-repo repository](https://github.com/Bambosh/uhsc-mod-repo):
 
+- [DeQuirk](https://github.com/Bambosh/uhsc-mod-repo/blob/master/dequirk.js), a configurable text quirk remover
 - [oddities](https://github.com/Bambosh/uhsc-mod-repo/tree/master/oddities), a mod that enables minor arcane features and tweaks in the collection app
 
 The best way to download these is generally the [releases](https://github.com/Bambosh/uhsc-mod-repo/releases) page, as there are multiple mods and only some are singlefile.
