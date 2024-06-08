@@ -53,6 +53,11 @@ There are also third-party mods:
 - [pogo](https://gist.github.com/GiovanH/d5dd1bc6803d284cfb2a58228762a808) uses <a href='https://sharkalien.itch.io/imp-pogo-ride'>sharkalien's godot pogo ride remake</a>
 - [Homestuck^2](https://github.com/FlaringK/UHC-homestuck-squared) An official continuation of Homestuck.
 
+## MSPFAs
+
+- [Rubyquest and Nan Quest](https://github.com/GiovanH/tuhc-fa-weaver/releases)
+- Gio's [LP Psycholonials](https://github.com/GiovanH/tuhc-fa-psycholonials/releases)
+
 ## Themes
 
 - [Win95 / WinXP themes](https://github.com/GiovanH/tuhc-themes)
