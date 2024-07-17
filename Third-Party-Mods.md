@@ -30,7 +30,6 @@ There are also third-party mods:
 - [UHC POV Cam](https://github.com/FlaringK/UHC-POV-Cam): A port of [madman-bob's POV Cam](https://github.com/madman-bob/Homestuck-POV-Cam) extension for the Homestuck website.
 - [eraserhead](https://gist.github.com/GiovanH/36da0849a44088ec79635de1ca1ad59a): Another typing quirk remover (WIP)
 - [semantic](https://github.com/GiovanH/uhc-semantic): Adds semantic tag info to text, and a page for browsing chat logs by speaker. Modding resource to be used for quirks and other handling.
-- [Text To Speech](https://cdn.discordapp.com/attachments/943035980129112074/1124849624981704714/K9HPFSh.zip): A simple proof-of-concept TTS (Known bugs: Doesn't work with multiple tabs open or with a non-default Font Family setting.)
 
 ## Swaps
 
