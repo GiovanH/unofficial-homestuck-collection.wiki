@@ -1,6 +1,6 @@
 These extensions have been developed by various people who have made them available to the public. Please see the individual developer of each extension for support.
 
-If you write an extension, please add it to this list.
+If you write an extension, please add it to this list. For more info on creating your own extensions, see the [modding readme](https://github.com/GiovanH/unofficial-homestuck-collection/blob/main/MODDING.md).
 
 For active support and more resources, [join our Discord Server!](https://discord.gg/43QHASFC2X)
 
