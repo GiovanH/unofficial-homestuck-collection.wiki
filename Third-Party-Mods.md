@@ -30,6 +30,7 @@ There are also third-party mods:
 - [UHC POV Cam](https://github.com/FlaringK/UHC-POV-Cam): A port of [madman-bob's POV Cam](https://github.com/madman-bob/Homestuck-POV-Cam) extension for the Homestuck website.
 - [eraserhead](https://gist.github.com/GiovanH/36da0849a44088ec79635de1ca1ad59a): Another typing quirk remover (WIP)
 - [semantic](https://github.com/GiovanH/uhc-semantic): Adds semantic tag info to text, and a page for browsing chat logs by speaker. Modding resource to be used for quirks and other handling.
+- [click.js](https://github.com/GiovanH/uhsc-mod-repo/blob/master/click.js): Emulates the IE7-era click navigation noise
 
 ## Swaps
 
