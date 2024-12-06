@@ -46,13 +46,13 @@ There are also third-party mods:
 
 - [DOOM](https://github.com/kobacat/tuhc-doom) adds a playable DOOM, Heretic and Hexen
 - [Super Mario 63](https://github.com/LuigiXHero/tuhc-sm63) adds a playable Super Mario 63
-- [Pong](https://github.com/MagicalFishing/pong), A simple port of Straker's HTML Pong for TUHC.
 - [bcplayer](https://github.com/GiovanH/tuhc-bcplayer), an in-app spoiler-aware music player that plays music from the bandcamp.
 - [Neko](https://github.com/Bambosh/uhsc-mod-repo/tree/latest/neko) ([dl](https://github.com/Bambosh/uhsc-mod-repo/releases/download/latest/neko.zip)) gives you a little friend on your page.
 - [Puzzlestuck](https://github.com/GiovanH/tuhc-puzzlestuck) The puzzlestuck flash game, ported to a browser page
 - [Homestuck Epilogues](https://github.com/FlaringK/UHC-homestuck-epilogues) Ten years after their adventure began, the heroes are enjoying a well-earned retirement on Earth C. But John still has one last choice to make.
 - [pogo](https://gist.github.com/GiovanH/d5dd1bc6803d284cfb2a58228762a808) uses <a href='https://sharkalien.itch.io/imp-pogo-ride'>sharkalien's godot pogo ride remake</a>
 - [Homestuck^2](https://github.com/FlaringK/UHC-homestuck-squared) An official continuation of Homestuck.
+- [PONG](https://github.com/MagicalFishing/pong), A simple port of Straker's HTML Pong for TUHC.
 
 ## MSPFAs
 
