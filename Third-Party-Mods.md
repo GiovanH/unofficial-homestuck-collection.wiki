@@ -41,7 +41,8 @@ There are also third-party mods:
 - [New Alternian Alphabet](https://github.com/Eldritchdraaks/New-Alternian-Alphabet), which replaces all readable Alternian text with the alphabet from Hiveswap.
 - [JOHN DO THE WINDY THING](https://github.com/Niklink/JOHN-DO-THE-WINDY-THING-mod), which restores the unofficially modified audio to Dave's Phat Beat Machine.
 - [Magic MacGuffins](https://github.com/nattropaic/magic-macguffins): Replaces uses of “juju” in chatlogs with “[magic] [macguffin](https://en.wikipedia.org/wiki/MacGuffin)”, inspired by the podcast [Homestuck Made This World](https://rangedtouch.com/homestuck-made-this-world/).
-- [TUHC Word Replacer](https://github.com/fourteevee/tuhc-word-replacer): While **this is not a drop-in mod for the collection**, it allows the user to generate a mod for the collection that can replace any single word (or group of words!) with any other single word (or group!). 
+- [TUHC Word Replacer](https://github.com/fourteevee/tuhc-word-replacer): While **this is not a drop-in mod for the collection**, it allows the user to generate a mod for the collection that can replace any single word (or group of words!) with any other single word (or group!).
+- [Chad Buskin](https://github.com/kittenchilly/chad-buskin): Replace every text instance of Dave's name with his TRUE one, Chad Buskin. 
 
 ## Extras
 
