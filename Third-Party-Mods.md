@@ -26,6 +26,7 @@ There are also third-party mods:
 - [Easter Eggs](https://github.com/Squornshellous-Beta/Easter-Eggs): Notes Flashes containing Trickster Mode or link easter eggs.
 - [Contrast Improver](https://github.com/Squornshellous-Beta/Contrast-Improver): Adds a contrasting background to text which is hard to read.
 - [Rex Duodecim Angelus](https://github.com/AriahSiwik/tuhc-rda): Inserts the popular fan animation "Rex Duodecim Angelus" into the comic.
+- [Rex Duodecim Angelus +](https://github.com/HyperTem/tuhc-rda): The "Rex Duodecim Angelus" mod, updated with an alternate option for where the animation is placed in the comic as well as a higher quality version of the animation than what was included in the original mod. Not made by the original author.
 - [Text Color Adjustments](https://github.com/SSM240/TUHC-TextColorAdjustments): Adjusts certain text colors to make things more legible on the default theme.
 - [UHC POV Cam](https://github.com/FlaringK/UHC-POV-Cam): A port of [madman-bob's POV Cam](https://github.com/madman-bob/Homestuck-POV-Cam) extension for the Homestuck website.
 - [Universal Viewport](https://github.com/HarryHinderson/UHC-Universal-Viewport): A significantly expanded and updated fork of UHC POV Cam
