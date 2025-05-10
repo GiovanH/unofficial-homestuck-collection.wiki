@@ -36,7 +36,8 @@ There are also third-party mods:
 
 ## Swaps
 
-- [The Homestuck Slur Replacement Project](https://github.com/GiovanH/HomestuckSlurReplacement), which removes slurs from the comic and included social media.
+- [Homestuck Slur Removal Mod](https://github.com/recordcrash/homestuck-slur-removal-mod), which simply censors slurs from the comic and other Hussie works.
+- [The Homestuck Slur Replacement Project](https://github.com/GiovanH/HomestuckSlurReplacement), which replaces slurs from the comic and included social media with original writing as well as [many other unrelated changes](https://hssrp.carrd.co/#text03).
 - [[S] Seer: Ask](https://github.com/waitingforrobots/seerask), adds previously unused audio track by Toby Fox to flash Seer: Ask.
 - [AI Upscaled AIDS](https://github.com/Sharkalien/AI-Upscaled-AIDS), which replaces the comic pages of And It Don't Stop with larger upscaled ones.
 - [New Alternian Alphabet](https://github.com/Eldritchdraaks/New-Alternian-Alphabet), which replaces all readable Alternian text with the alphabet from Hiveswap.
