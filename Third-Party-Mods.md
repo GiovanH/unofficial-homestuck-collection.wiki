@@ -62,7 +62,7 @@ There are also third-party mods:
 
 - [Rubyquest and Nan Quest](https://github.com/GiovanH/tuhc-fa-weaver/releases)
 - Gio's [LP Psycholonials](https://github.com/GiovanH/tuhc-fa-psycholonials/releases)
-- iSmile02's [Sburb Done Quick](https://github.com/Notsly/Sdq-UHC
+- iSmile02's [Sburb Done Quick](https://github.com/Notsly/Sdq-UHC)
 ## Themes
 
 - [Win95 / WinXP themes](https://github.com/GiovanH/tuhc-themes)
