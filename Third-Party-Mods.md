@@ -33,6 +33,7 @@ There are also third-party mods:
 - [eraserhead](https://gist.github.com/GiovanH/36da0849a44088ec79635de1ca1ad59a): Another typing quirk remover (WIP)
 - [semantic](https://github.com/GiovanH/uhc-semantic): Adds semantic tag info to text, and a page for browsing chat logs by speaker. Modding resource to be used for quirks and other handling.
 - [click.js](https://github.com/GiovanH/uhsc-mod-repo/blob/master/click.js): Emulates the IE7-era click navigation noise
+- [exclusive content](https://github.com/HarryHinderson/exclusive-content): Adds Official Discord exclusive content.
 
 ## Swaps
 
