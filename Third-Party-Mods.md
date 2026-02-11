@@ -77,6 +77,7 @@ There are also third-party mods:
 - [Brazilian Portuguese](https://github.com/AdokCaulifla/HomestuckPTBR) (Act 4)
 - [Russian v1.20](https://drive.google.com/drive/folders/1wSuWH2o4ODaKp6ml1BohF98uXRFB4-xh?usp=sharing) (Whole MSPA & _Homestuck too, of course_)
 - [Chinese localization](https://github.com/ToasterToastsToast/UHC_assetsForChinese) full Chinese homestuck localizations.
+- [Hungarian](https://magyaritasok.hu/games/homestuck) (Act 1 and Jailbreak)
 
 ## Shitposts
 
