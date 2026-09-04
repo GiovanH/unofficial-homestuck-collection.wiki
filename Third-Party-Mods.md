@@ -67,6 +67,7 @@ There are also third-party mods:
 - [Sburb: Refresh](https://github.com/Notsly/Refresh-UHC)
 - [I Built a Boyfriend](https://github.com/Notsly/Boyfriend-UHC)
 - [Trial Nevrex](https://github.com/Notsly/Nevrex-UHC)
+- [sburb.EXE](https://github.com/Cypricbeat/sburb.EXE-UHC/)
 
 ## Themes
 
